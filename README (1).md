@@ -2,7 +2,7 @@
 
 DisKit is a desktop learning tool that shows how operating-system disk scheduling algorithms order pending read/write requests and how far the disk head travels to serve them. Enter a disk size, a head position and a request queue, pick an algorithm, and DisKit shows the service order, the total head movement and an interactive chart of the head path.
 
-Built by **Group 7**.
+Built by **Group 7**. IT-2109
 ## Features
 
 - Three algorithms: **FCFS**, **SSTF** and **SCAN** (with a choice of sweep direction)
